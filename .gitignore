@@ -1,0 +1,23 @@
+# 本地環境變數與機密設定
+.env
+.env.*
+config.local.js
+secrets.json
+
+# Google Apps Script CLI (clasp) 憑證與本地設定
+.clasprc.json
+.clasp.json
+
+# 作業系統與編輯器暫存檔
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 輔助工具與日誌產物
+node_modules/
+__pycache__/
+*.log
